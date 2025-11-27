@@ -29,7 +29,7 @@ This repository contains **three main files**:
 |------|------------|
 | `daily_challenges.sql` | Contains all 21 days of SQL practice, organized day-by-day. |
 | `IDC_Pizza.sql` | Mini-project completed mid-way, analyzing pizza sales to drive business insights. |
-| `SQL_Murder_Mystery_Capstone.ipynb` | Final case study solving the "Who Killed the CEO?" SQL mystery using complex logic and investigative querying. |
+| `SQL_Murder_Mystery_Capstone.sql` | In Progress (Estimated completion: **29 Nov 2025**) | A final investigative case study solving the "Who Killed the CEO?" SQL mystery using advanced SQL reasoning and querying. |
 
 ---
 
